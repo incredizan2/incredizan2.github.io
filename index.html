@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(window.top!==window.self){document.documentElement.style.display="none";window.top.location=window.self.location.href}</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>The Family Table</title>
+    <meta name="theme-color" content="#12101B" />
+    <!-- Installable on iPhone (Safari > Share > Add to Home Screen) and Android -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Family Table" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <style id="expo-reset">
+      html, body { height: 100%; background: #12101B; }
+      body { overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+      #root { display: flex; height: 100%; flex: 1; }
+      input, textarea { font-size: 16px; }
+    </style>
+  <meta name="theme-color" content="#0E1210">
+<link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script>
+      // Offline support (see sw.js). Ignored where service workers aren't allowed.
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
+      }
+    </script>
+  <script src="/_expo/static/js/web/index-3b21b245147ca3ef2f25bcba092ffde0.js" defer></script>
+</body>
+</html>
